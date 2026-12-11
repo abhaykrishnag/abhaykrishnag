@@ -1,13 +1,13 @@
 <h1 align="left">Hi, I'm Abhay Krishna </h1>
 
 <p align="left">
-Aspiring AI Engineer • Backend Engineer 
+Aspiring AI Engineer • Backend Engineer • Data Analyst
 </p>
 
 <h3 align="left">SUMMARY</h3>
 
 <p align="left">
-Backend focused developer specializing in Node.js and real-time web systems. Experience designing REST APIs, authentication systems (JWT-based), WebSocket driven updates, and relational/non-relational database schemas using MySQL and MongoDB. Strong hands-on exposure to AI augmented development workflows using tools such as Cursor, Claude, Antigravity, Codewiki, Bubble, and Lovable for code generation, architecture planning, documentation, and refactoring. Passionate about building scalable backend systems with structured engineering practices.
+I'm a Computer Applications student from Kerala with an interest in software development, backend engineering and data analysis. I've worked on projects involving REST APIs, databases, real-time communication, and AI-powered applications. Currently, I'm strengthening my fundamentals and exploring better ways to build useful software.
 </p>
 
 
